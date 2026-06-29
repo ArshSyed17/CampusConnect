@@ -1,0 +1,16 @@
+{
+  "name": "campusconnect",
+  "private": true,
+  "version": "1.0.0",
+  "description": "CampusConnect — React frontend + JSON Server backend",
+  "scripts": {
+    "server": "json-server --watch db.json --port 3001",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "build": "npm run build --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "json-server": "^0.17.4"
+  }
+}
